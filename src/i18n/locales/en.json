@@ -10,7 +10,7 @@
     "darkMode": "Dark mode"
   },
   "boot": {
-    "title": "Warning - Epilepsy and safety",
+    "title": "Warning - Epilepsy and safety",
     "text": "This website contains flashing colors\nand large areas of bright white.",
     "darkQuestion": "Prefer dark mode?",
     "darkHint": "Switch to the moon at the bottom of the screen.",

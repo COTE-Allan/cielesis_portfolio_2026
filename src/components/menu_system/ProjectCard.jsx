@@ -10,22 +10,42 @@ import './ProjectCard.scss';
 
 // safari draws the transparent parts of a webm in black.
 const SUPPORTS_ALPHA_WEBM = !/^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+const SMALL_SCREEN = matchMedia('(max-width: 1024px)').matches;
+
+// sets the source itself so it can release the decoder on unmount, which react would not undo.
+function LogoVideo({src, ...props}) {
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const video = ref.current;
+    video.src = src;
+    return () => {
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+    };
+  }, [src]);
+
+  return <video ref={ref} muted loop playsInline preload="auto" {...props} />;
+}
 
 export function ProjectCard({modal, onClose, item}) {
   const animation = (enter, exit) => `animate__animated animate__${modal.isOpen ? enter : exit}`;
   const jingle = item?.jingle;
   const stopJingle = useRef(null);
-  const videoRef = useRef(null);
-  const logoVideo = SUPPORTS_ALPHA_WEBM ? item?.logoVideo : undefined;
+  const logoVideo = SUPPORTS_ALPHA_WEBM
+    ? (SMALL_SCREEN && item?.logoVideoMobile) || item?.logoVideo
+    : undefined;
   const logoAnimation = animation('zoomIn', 'zoomOut');
   const logoClass = `project-img ${logoAnimation}`;
 
   const onLogoAnimationStart = (event) => {
     if (!modal.isOpen || event.animationName !== 'zoomIn') return;
 
-    if (videoRef.current) {
-      videoRef.current.currentTime = 0;
-      videoRef.current.play().catch(() => {});
+    const logo = event.currentTarget;
+    if (logo instanceof HTMLVideoElement) {
+      logo.currentTime = 0;
+      logo.play().catch(() => {});
     }
     if (jingle) {
       stopJingle.current?.();
@@ -56,15 +76,10 @@ export function ProjectCard({modal, onClose, item}) {
       {item && (
         <>
           {logoVideo ? (
-            <video
-              ref={videoRef}
+            <LogoVideo
               className={logoClass}
               src={logoVideo}
               aria-label={item.label}
-              muted
-              loop
-              playsInline
-              preload="auto"
               onAnimationStart={onLogoAnimationStart}
             />
           ) : item.logo ? (

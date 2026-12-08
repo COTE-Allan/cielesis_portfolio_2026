@@ -1,25 +1,31 @@
 import vnJingle from '../../assets/projects/void_nebula/vn_jingle.wav';
 import vnLogoVideo from '../../assets/projects/void_nebula/vn_logo.webm';
+import vnLogoVideoMobile from '../../assets/projects/void_nebula/vn_logo_mobile.webm';
 import vnMiniature from '../../assets/projects/void_nebula/vn_miniature.webp';
 
 import takesMiniature from '../../assets/projects/takes/takes_miniature.webp'
 import takesLogoVideo from '../../assets/projects/takes/takes_logo.webm';
+import takesLogoVideoMobile from '../../assets/projects/takes/takes_logo_mobile.webm';
 import takesJingle from '../../assets/projects/takes/takes_jingle.wav';
 
 import babelfestMiniature from '../../assets/projects/babelfest/babelfest_miniature.webp';
 import babelfestLogoVideo from '../../assets/projects/babelfest/babelfest_logo.webm';
+import babelfestLogoVideoMobile from '../../assets/projects/babelfest/babelfest_logo_mobile.webm';
 import babelfestJingle from '../../assets/projects/babelfest/babelfest_jingle.wav';
 
 import lofiRadioMiniature from '../../assets/projects/lofi_radio/lofi_radio_miniature.webp';
 import lofiRadioLogoVideo from '../../assets/projects/lofi_radio/lofi_radio_logo.webm';
+import lofiRadioLogoVideoMobile from '../../assets/projects/lofi_radio/lofi_radio_logo_mobile.webm';
 import lofiRadioJingle from '../../assets/projects/lofi_radio/lofi_radio_jingle.wav';
 
 import alternativeMiniature from '../../assets/projects/alternative/alternative_miniature.webp';
 import alternativeLogoVideo from '../../assets/projects/alternative/alternative_logo.webm';
+import alternativeLogoVideoMobile from '../../assets/projects/alternative/alternative_logo_mobile.webm';
 import alternativeJingle from '../../assets/projects/alternative/alternative_jingle.wav';
 
 import mlMiniature from '../../assets/projects/ml/ml_miniature.webp';
 import mlLogoVideo from '../../assets/projects/ml/ml_logo.webm';
+import mlLogoVideoMobile from '../../assets/projects/ml/ml_logo_mobile.webm';
 import mlJingle from '../../assets/projects/ml/ml_jingle.wav';
 
 import badgeKali from '../../assets/badges/badge_kali.webp';
@@ -71,6 +77,7 @@ export const ITEMS = {
   'icon-VN': {
     image: vnMiniature,
     logoVideo: vnLogoVideo,
+    logoVideoMobile: vnLogoVideoMobile,
     jingle: vnJingle,
     link: 'https://store.steampowered.com/app/4212830/Void_Nebula/',
     isApp: true,
@@ -83,6 +90,7 @@ export const ITEMS = {
   'icon-TAKES': {
     image: takesMiniature,
     logoVideo: takesLogoVideo,
+    logoVideoMobile: takesLogoVideoMobile,
     jingle: takesJingle,
     link: 'https://cielesis.itch.io/explosive-knight-takes-flying-pawn',
     isApp: true,
@@ -94,6 +102,7 @@ export const ITEMS = {
   'icon-babelfest': {
     image: babelfestMiniature,
     logoVideo: babelfestLogoVideo,
+    logoVideoMobile: babelfestLogoVideoMobile,
     jingle: babelfestJingle,
     link: 'https://babelfest.fr/',
     isApp: true,
@@ -105,6 +114,7 @@ export const ITEMS = {
   'icon-mission-locale': {
     image: mlMiniature,
     logoVideo: mlLogoVideo,
+    logoVideoMobile: mlLogoVideoMobile,
     jingle: mlJingle,
     link: 'https://www.behance.net/gallery/249240195/Mission-Locale-Visual-Rebranding',
     isApp: true,
@@ -112,6 +122,7 @@ export const ITEMS = {
   'icon-webcomic-alternative': {
     image: alternativeMiniature,
     logoVideo: alternativeLogoVideo,
+    logoVideoMobile: alternativeLogoVideoMobile,
     jingle: alternativeJingle,
     link: 'https://www.mangadraft.com/manga/alternative',
     isApp: true,
@@ -122,6 +133,7 @@ export const ITEMS = {
   'icon-lofi-cafe': {
     image: lofiRadioMiniature,
     logoVideo: lofiRadioLogoVideo,
+    logoVideoMobile: lofiRadioLogoVideoMobile,
     jingle: lofiRadioJingle,
     link: 'https://lofi-cafe.cielesis.fr/',
     isApp: true,

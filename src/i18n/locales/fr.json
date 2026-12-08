@@ -10,7 +10,7 @@
     "darkMode": "Mode sombre"
   },
   "boot": {
-    "title": "Avertissement - Épilepsie et sécurité",
+    "title": "Avertissement - Épilepsie et sécurité",
     "text": "Ce site contient des couleurs clignotantes\net de grandes zones de blanc vif.",
     "darkQuestion": "Vous préférez le mode sombre ?",
     "darkHint": "Cliquez sur la lune en bas de l'écran.",
@@ -114,7 +114,7 @@
   },
   "folderDescs": {
     "folder-games": "Les jeux que j'ai créés, d'une sortie complète sur Steam aux projets de gamejam, et mes mods.",
-    "folder-socials": "Où me trouver et suivre ce sur quoi je travaille.",
+    "folder-socials": "La liste de mes réseaux sociaux.",
     "folder-websites": "Des sites et applis web que j'ai conçus et développés.",
     "folder-videos": "Trailers, devlogs et autres vidéos que j'ai montés.",
     "folder-webcomics": "Les BD que j'ai écrites et dessinées, à lire en ligne.",
